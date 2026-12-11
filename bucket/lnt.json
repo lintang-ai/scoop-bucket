@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Lintang: an automated code review agent.",
   "homepage": "https://lintang.ai",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/lintang-ai/lnt/releases/download/v1.3.0/lnt-windows-x64.zip",
-      "hash": "8a21cf668977e6bd02f6abb1769c9530dcc7db50428f4c2dc8c85a5b369e275a"
+      "url": "https://github.com/lintang-ai/lnt/releases/download/v1.3.1/lnt-windows-x64.zip",
+      "hash": "5ebd5709f59e8c0728a041aebe756f093cff29bbf43993157a4910b73a9dabed"
     },
     "arm64": {
-      "url": "https://github.com/lintang-ai/lnt/releases/download/v1.3.0/lnt-windows-arm64.zip",
-      "hash": "077093e22f19427d7a1f9a943915a9d14e0e2e1d57193e46aa24b47d702aa0e1"
+      "url": "https://github.com/lintang-ai/lnt/releases/download/v1.3.1/lnt-windows-arm64.zip",
+      "hash": "5011d7a281b1ddf42becef0efa58e909d4ffb00ce52f3c1f7b60c27f08d327de"
     }
   },
   "bin": "lnt.exe"
